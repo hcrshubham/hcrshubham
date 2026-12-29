@@ -34,7 +34,7 @@ I'm a **Software Developer** at **TCS** with 3 years of experience specializing 
 - **Certificate of Merit** in *Hands-on Approach to AI for Real-World Applications* by **IIT Kharagpur** (October 2024)
 
 ## 🔗 Connect with Me
-[GitHub](https://github.com/hcrshubham/) | [LinkedIn](https://www.linkedin.com/in/hcrshubham/) | [Instagram](https://www.instagram.com/hcrshubham/)
+[Portfolio](https://shubhamsharma.in/) | [GitHub](https://github.com/hcrshubham/) | [LinkedIn](https://www.linkedin.com/in/hcrshubham/) | [Instagram](https://www.instagram.com/hcrshubham/)
 
 ## 📈 GitHub Stats
 ![Shubham's GitHub stats](https://github-readme-stats.vercel.app/api?username=shubham-sharma&show_icons=true&theme=radical)

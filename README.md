@@ -82,7 +82,7 @@ technical expertise, certifications, and engineering articles.
 - Anthropic
 - Hands-on Approach to AI for Real-World Applications – IIT Kharagpur
 
-[Explore my certifications](https://shubhamsharma.in/)
+[Explore my certifications](https://shubhamsharma.in/certificate)
 
 ---
 
